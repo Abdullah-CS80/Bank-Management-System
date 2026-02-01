@@ -1,0 +1,60 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (Project 3 - Bank System Lesson #28-37 Bank Extensions.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  My C++ Template.cpp
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsString.h(35,19): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsString.h(49,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsString.h(171,20): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsString.h(281,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsString.h(307,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsString.h(344,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsInputValidate.h(154,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsInputValidate.h(161,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsUser.h(27,25): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsUser.h(344,43): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(29,56): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(361,22): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(372,23): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(418,38): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(419,45): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(420,47): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsTotalBalancesScreen.h(58,86): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsCurrency.h(35,94): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../../../Course%20#11%20-%20OOP%20as%20it%20Should%20Be%20(Applications)/Course11-Full%20Project/Coursr11-MyBankSystem/My%20C++%20Template.cpp')
+  
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(348,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsBankClient.h(377,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\Coursr11-MyBankSystem\clsUser.h(292,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Coursr11-MyBankSystem.vcxproj -> F:\Programming\Course #11 - OOP as it Should Be (Applications)\Course11-Full Project\x64\Debug\Course11-FullProject.exe
